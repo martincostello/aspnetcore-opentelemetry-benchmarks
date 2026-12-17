@@ -9,14 +9,14 @@
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
-    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.1-alpha.0.6" />
-    <PackageVersion Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.22.0-beta.1.4" />
-    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.1-alpha.0.6" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.AWS" Version="1.21.1-alpha.0.173" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.21.0-beta.2.108" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.1-alpha.0.156" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.SqlClient" Version="1.21.1-alpha.0.147" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.StackExchangeRedis" Version="1.21.0-beta.1.148" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.1-alpha.0.14" />
+    <PackageVersion Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.22.0-beta.1.12" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.1-alpha.0.14" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AWS" Version="1.21.1-alpha.0.182" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.21.0-beta.2.117" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.1-alpha.0.165" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.SqlClient" Version="1.21.1-alpha.0.156" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.StackExchangeRedis" Version="1.21.0-beta.1.157" />
     <PackageVersion Include="StackExchange.Redis" Version="3.5.15" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
